@@ -61,7 +61,7 @@
       (def state (imperative-shell/get-state ctx))
       (def app-db (d/db (:app/conn ctx)))
       (def matrikkel-db (d/db (:matrikkel/conn ctx)))
-      [:mtdo-updated :app-db :matrikkel-db :state :ctx])"))
+      [:mtdo-updated 'app-db 'matrikkel-db 'state 'ctx])"))
 
 (define-key cider-mode-map (kbd "M-D") #'matnyttig-mtdo-eval)
 
